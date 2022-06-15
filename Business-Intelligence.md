@@ -114,3 +114,4 @@ e.g. management only → fewer and rarer queries
 
 ![image](https://user-images.githubusercontent.com/92038788/173414232-076a5aa5-f6b1-4baf-89ab-d4e75d5f3139.png)
 
+# Business Performance Management
