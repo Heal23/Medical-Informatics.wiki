@@ -215,4 +215,74 @@ Formerly known under the acronym SUCCESS, the IBCS standard can be broken down i
 (Say, Unify, Condense Check, Enable, Simplify, Structure)
 
 # Multidimensional analyses
+## Purpose
+A multidimensional model helps to answer questions. It supports analytical processing, which opposed to transactional, does not need to create, or manipulate data records, but is based on reading data.
+
+_Criteria's for "Good data models" _
+* Precision: reflect reality accurately
+* Granularity: as detailed as necessary for it's purpose
+* Complexity: as easy to understand and as easy as possible 
+* Efficiency: the model should guarantee efficiency in terms of
+  * query throughput
+  * transaction throughput
+  * Disk space consumption
+* Consistency: should easily keep data consistent in any scenario
+
+## Supported analyses
+How do we construct a model
+### Typical analytical questions
+Broadly speaking, analytical questions may come from two sides:
+* Business performance management: business stakeholders want to monitor the achievement of strategic company goals and understand where deviations come from.
+* Operational decisions: the execution of business processes involves decisions.
+
+### Online analytical processing (OLAP)
+![image](https://user-images.githubusercontent.com/92038788/175256282-ba32fcfb-6fd6-4307-9707-10d644fee1e6.png)
+
+OLAP is interactive since it lets users easily change what is diplayed in rows, columns and inner cells of the table. This happens through a few simple operations that can be described as follows:
+
+* Drill down/roll up
+* Slice
+* Dice
+* Split / merge
+* Drill through
+
+## Construction
+The following step should be followed to construct a multidimensional model
+1. Select the business process.
+2. Declare the grain.
+3. Identify the dimensions.
+4. Identify the facts.
+
+## Modeling languages
+Having gone through the four steps of Kimball’s process, we have identified facts, measures, dimensions and their hierarchies. In order to document these, it is good practice to use a graphical modeling language 
+### ME/R
+ME/R is used to create very simple models – where attributes of dimensions cannot be modeled. That is, ME/R trades expressiveness for simplicity. 
+* A cube symbol: the cube denotes what the facts are.
+* Hierarchy levels: These are denoted by boxes with a hierarchy symbol inside. 
+* An arrow for hierarchical relations
+
+### mUML
+mUML is more expressive than ME/R, but also results in significantly more complex models.
+![image](https://user-images.githubusercontent.com/92038788/175263803-d4479990-aa2c-4012-b180-8f091d60e1b1.png)
+
+## Physical storage
+### Relational storage
+It is called a snowflake schema. In a snowflake schema, there is one table that contains the facts. Via foreign keys the fact table links to further tables which contain the lowest level of each dimension hierarchy. In a snowflake schema, each hierarchy level has its own table – each level links to the next level via foreign keys.
+![image](https://user-images.githubusercontent.com/92038788/175269912-e2e38a67-b2df-46ae-878f-e396db06dade.png)
+
+### Physically multidimensional storage
+Some vendors of BI systems have developed proprietary databases that are optimised for querying multidimensional data. To this end, data is stored in so-called cubes which are essentially multidimensional arrays.
+![image](https://user-images.githubusercontent.com/92038788/175270195-5f0a03f1-56a1-4bbd-871d-722fd96ebc15.png)
+
+## Hybrid storage and querying (HOLAP)
+### ROLAP vs MOLAP
+* ROLAP stores multidimensional models in relational databases; data retrieval is based on star joins. In most cases, ROLAP implementations do not precompute aggregates, i.e. aggregation is done on the fly at runtime when requested by users.
+* MOLAP uses multidimensional arrays to store models, where dimensions are used to address the cells, which contain the values of fact measures. This storage requires that all possible aggregates (cuboids) for all combinations of dimensions and their hierarchy levels are precomputed and stored physically in the array. This means that querying at runtime simply fetches values that are already computed in advance.
+![image](https://user-images.githubusercontent.com/92038788/175270704-3e93f944-33b8-47cf-8fd3-48fa8fb4d233.png)
+### HOLAP approaches to partitioning
+* Vertical partitioning: stores aggregations in the multidimensional array for fast access, and fine-grained/detailed data in the relational database. This approach is based on the insight that users usually query aggregated data and drill-throughs or drill-downs to the lowest level of dimension hierarchies are rare. This approach also has the advantage that one can choose only higher levels of dimension hierarchies for building the MOLAP cube and thus ensure scalability by reducing the number of cuboids.
+* Horizontal partitioning: stores often-queried slices or dices of data in the multidimensional arrays and the rest in a relational database.A very popular dimension for dicing data in horizontal partitioning is the time dimension: recent data is put into the array and older data into the relational database. This often works well because old data is not queried that often. However, with this approach scalability can remain an issue because it does not reduce the number of dimensions/cuboids to be dealt with by the MOLAP cube.
+
+# Data Warehousing
+
 
