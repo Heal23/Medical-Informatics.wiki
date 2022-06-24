@@ -283,6 +283,7 @@ Some vendors of BI systems have developed proprietary databases that are optimis
 * Vertical partitioning: stores aggregations in the multidimensional array for fast access, and fine-grained/detailed data in the relational database. This approach is based on the insight that users usually query aggregated data and drill-throughs or drill-downs to the lowest level of dimension hierarchies are rare. This approach also has the advantage that one can choose only higher levels of dimension hierarchies for building the MOLAP cube and thus ensure scalability by reducing the number of cuboids.
 * Horizontal partitioning: stores often-queried slices or dices of data in the multidimensional arrays and the rest in a relational database.A very popular dimension for dicing data in horizontal partitioning is the time dimension: recent data is put into the array and older data into the relational database. This often works well because old data is not queried that often. However, with this approach scalability can remain an issue because it does not reduce the number of dimensions/cuboids to be dealt with by the MOLAP cube.
 
-# Data Warehousing
+# Predictive analytics
+
 
 
