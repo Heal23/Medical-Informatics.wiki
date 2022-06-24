@@ -285,5 +285,12 @@ Some vendors of BI systems have developed proprietary databases that are optimis
 
 # Predictive analytics
 
+# Text Mining
+## BIO Notation
+* B-PER indicates that the word is at the beginning of a person PER entity mention.
+* I-PER indicates a word that appears inside of an entity mention
+* ORG organization
+* LOC location
+
 
 
