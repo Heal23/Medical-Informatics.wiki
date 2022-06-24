@@ -166,8 +166,8 @@ OLAP reporting BI Tech to support decision making based on Data
 * Individuals are described by variables also called attributes or features
 * A measurement is obtaining a value of a variable for an individual
 * Two types of variables
-  * categorical variables (also called qualitative or nominal)
-  * numerical variables (also called quantitative variables)
+  * categorical variables (also called qualitative or nominal), best representation are with frequency tables, pie charts, bar charts, Mode)
+  * numerical variables (also called quantitative variables) (histogram, Median, Mean,)
 
 ## Important types of distributions
 ### Normal distribution
