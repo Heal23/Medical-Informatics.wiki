@@ -114,11 +114,13 @@ There are 5 primary ways to manage your project risks:
 * Creating plans for monitoring the triggers that activate the risk.
 * Building action plans that can be immediately mobilized upon occurrence of the risk.
 4. Mitigation Since risk is a function of probability and severity, both of these factors can be crutinized to reduce the risk of project failure.
-* Probability of occurance: Take measures to reduce the likelihood of a risk occurring. This is usually a more preferable option than reducing the severity because it’s better not to experience the risk occurrance in the first place.
+* Probability of occurrence: Take measures to reduce the likelihood of a risk occurring. This is usually a more preferable option than reducing the severity because it’s better not to experience the risk occurrence in the first place.
 * Severity: Reduce the impact of the risk on the critical success factors of the project.
 5. Transference Finally, you can transfer the risk onto another party. Naturally, this will usually require some form of trade-off (or cost). Shifting the consequence of a risk to a third party is not always easy but is often overlooked.
 ## Measurements and Metric
 ![image](https://user-images.githubusercontent.com/92038788/176184804-52e5dd56-8b2b-4474-81dc-2706855e1e47.png)
+# Software Life Cycle Models
+
 
 
 
