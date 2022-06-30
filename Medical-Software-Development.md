@@ -465,3 +465,55 @@ Typical systems are: GNU Arch, Bazaar-NG, BitKeeper, Git, Monotone, Mercurial
 
 # Software Build process (scrtipt)
 
+# Apache Maven
+Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project’s build, reporting and documentation from a central piece of information. Maven’s primary goal is to allow a developer to comprehend the complete state of a development effort in the shortest period of time. In order to attain this goal, Maven deals with several areas of concern:
+
+* Making the build process easy While using Maven doesn’t eliminate the need to know about the underlying mechanisms, Maven does shield developers from many details. Medical Software Development R. Tanner, D.Herzig
+* Providing a uniform build system Maven builds a project using its project object model (POM) and a set of plugins. Once you familiarize yourself with one Maven project, you know how all Maven projects build. This saves time when navigating many projects.
+* Providing quality project information Maven provides useful project information that is in part taken from your POM and in part generated from your project’s sources. For example, Maven can provide:
+  * Change log created directly from source control
+  * Cross referenced sources
+  * Mailing lists managed by the project
+  * Dependencies used by the project
+  * Unit test reports including coverage
+
+Maven accepts third party plugins too encourage better development. Maven also assists in project workflow such as release and issue management.
+The pom.xml is the core of a project configuration
+
+The most important information is:
+* General information: Project information, Package …
+* Dependencies: Dependencies to external libraries,
+* Build: information for the build process (plugins),
+* Properties: project specific properties (e.g. Java version),
+* Profile: Build variants (e.g. PROD, DEV, TST),
+* Repositories: 3rd party repositories
+* Reporting: Documentation
+All information is stored in a file called pom.xml, General information will be described in the following way (groupID, ArtifactID, Version, Packaging, Name, URL)
+The BUILD Process in Maven contains (compile, test, package, integration test, install, deploy, clean, site
+
+# API Development
+An application programming interface (API) is an interface that defines interactions between multiple software applications or mixed hardware-software intermediaries. It defines the kinds of calls or requests that can be made, how to make them, the data formats that should be used, the conventions to follow, etc. It can also provide extension mechanisms so that users can extend existing functionality in various ways and to varying degrees. An API can be entirely custom, specific to a component, or designed based on an industry-standard to ensure interoperability. Through information hiding, APIs enable modular programming, allowing users to use the interface independently of the implementation.
+
+FAIR data are data which meet principles of fundability, accessibility, interoperability, and reusability. The acronym and principles were defined in a March 2016 paper in the journal Scientific Data by a consortium of scientists and organizations. The FAIR (Findable, Accessible, Interopable, Reusable) principles emphasize machine-actionability (i.e., the capacity of computational systems to find, access, interoperate, and reuse data with none or minimal human intervention) because humans increasingly rely on computational support to deal with data as a result of the increase in volume, complexity, and creation speed of data.
+
+REST API and GraphQL are the common technologies used to develop API
+
+# Testing tools
+
+* Unit-Test-Framework supports the creation and execution of unit tests
+* Automatic execution After defnition and implementation of a set of test cases, these test cases could be repeated in an automatic fashion, without having any user interaction (repeat/playback).
+* Source code analysis Monitoring complexity and compliance with coding conventions.
+* Coverage reports Create a report with the information about how much of the code is covered with a unit test.
+* Memory analysis Analyzing the memory usage of the software.
+* Load test Analyze the behavior of the system with a diferent number of simultaneous executed operations (load/performance test).
+* Web tests Checking functionality, usability, security, compatibility and performance of web application.
+* Management and documentation Test planning and documentation
+
+Source code analysis (checkstyle for Java as example) is one of the most thorough methods available for auditing software. A scanner is used to fnd potential trouble spots in source code, and then these spots are manually audited for security concerns.
+Typical categories are:
+* Compliance with coding guidelines (code conventions)
+* Object comparison
+* Equals / hashcode issues
+* Performance issues
+* Unused local variables, methods, parameters
+* Duplicated code
