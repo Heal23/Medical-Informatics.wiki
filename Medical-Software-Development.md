@@ -322,3 +322,146 @@ Software testing is defined as an activity to check whether the actual results m
 * Function test            Testing functional requirements
 * System test              Test of entire system under realistic conditions
 
+### White box testing
+is testing of a software solution's internal structure, design, and coding. In this type of testing, the code is visible to the tester. It focuses primarily on verifying the flow of inputs and outputs through the application, improving design and usability, strengthening security. White box testing is also known as Clear Box testing, Open Box testing, Structural testing, Transparent Box testing, Code-Based testing, and Glass Box testing. It is usually performed by developers.
+
+### Black box testing
+is defined as a testing technique in which functionality of the Application Under Test (AUT) is tested without looking at the internal code structure, implementation details and knowledge of internal paths of the software. This type of testing is based entirely on software requirements and specifications. In BlackBox Testing we just focus on inputs and output of the software system without bothering about internal knowledge of the software program.
+
+# Software Maintenance
+Software maintenance is widely accepted part of Software Development Life Cycle (SDLC). It stands for all the modifications and updates done after the delivery and introduction of a software product.
+
+Activities
+* Develop maintenance strategy (including schedule and resource planning)
+* Provide maintenance constraints as inputs to requirements
+* Report the need for corrective design changes
+* Record failure and lifetime data
+
+Reasons for modifications
+* Market Conditions - Policies, which changes over the time, such as taxation and newly introduced constraints like, how to maintain bookkeeping
+* Client Requirements - Over the time, customer may ask for new features or functions in the software
+* Host Modifications - If any of the hardware and/or platform (such as operating system) of the target host changes, software changes are needed to keep adaptability
+* Organization Changes - If there is any business level change at client end, such as reduction of organization strength, acquiring another company, organization venturing into new business
+* Software Quality - If defects or bugs occur
+
+## Software Maintenance Types
+* Corrective Maintenance - This includes modifications and updates done in order to correct or fix problems, which are either discovered by user or concluded by user error reports
+* Adaptive Maintenance - This includes modifications and updates applied to keep the software product up-to date and tuned to the ever changing world of technology and business environment
+* Perfective Maintenance - This includes modifications and updates done in order to keep the software usable over long period of time. It includes new features, new user requirements for refining the software and improve its reliability and performance
+* Preventive (Predictive) Maintenance - This includes modifications and updates to prevent future problems of the software. It aims to attend problems, which are not significant at this moment but may cause serious issues in future
+
+### Software maintenance maintainability characteristics
+* adaptability
+* changeability
+* stability
+* testability
+* modularity
+* reusability
+
+### Maintenance costs:
+* The standard age of any software is considered up to 10 to 15 years
+* Older software, which is meant to work on slow machines with less memory and storage capacity cannot keep itself challenging against newly coming enhanced software on modern hardware
+* As technology advances, it becomes costly to maintain old software
+* Most maintenance engineers are newbie and use trial and error method to rectify problem
+* Often, changes made can easily hurt the original structure of the software, making it hard for any subsequent changes
+* Changes are often left undocumented which may cause more conflicts in future
+
+![image](https://user-images.githubusercontent.com/92038788/176671830-232256ac-5c1d-4e14-9e36-fe0c4b6059a6.png)
+
+![image](https://user-images.githubusercontent.com/92038788/176671877-e61b73a9-0875-4b74-ad64-ff6582ff62a8.png)
+
+### Service Level Agreement SLA
+* Set of services (release changes, upgrades, bugfixes, hotline/helpdesk, training, …)
+* Responsibilities (service provider & customer)
+* Availability, performance, schedule
+* Standards & regulations
+* Service level indicators („KPI“)
+* Priorities & escalation management
+* Prices, consequences / penalties
+
+### Test automation
+* Create test-cases (test data and scripts)
+* Perform tests
+* Analyze test results
+* Document test results
+* Test management
+
+TEST TOOLS
+* Selenium – Web App Testing
+* Appium – Mobile App Testing
+* Selendroid – Android Testing
+* Cucumber – BDD Testing (BDD Behaviour Driven Development)
+* JMeter – Load Testing
+* The Grinder – Load Testing
+* BATS – Bash Testing
+* Linux Desktop Testing Project – GUI Testing
+* Bugzilla – Bug Tracker
+* QMetry Automation Framework – Test management
+
+## IT Risk Management
+
+![image](https://user-images.githubusercontent.com/92038788/176672451-98d5dd85-881a-4090-8569-3ca033be56fc.png)
+
+![image](https://user-images.githubusercontent.com/92038788/176672522-ddd7095f-67e3-4be3-b608-fc5668c9a980.png)
+
+# Requirements Engineering 
+* Elicitation: build an understanding of the problem that the software is required to solve. It is fundamentally a human activity and is where the stakeholders are identified and relationships established between the development team and the customer.
+* Analysis: detect and resolve conflicts between requirements, discover the bounds of the software and how it must interact with its organizational and operational environment, elaborate system requirements to derive software requirements.
+* Architectural Design: the system structure with its components, their connections and interfaces. Specification: create a document that can be systematically reviewed, evaluated, and approved.
+  * Stakeholder Requirements Specification
+  * System Requirements Specification
+  * Software Requirements Specification
+* Validation: verify that a requirements document conforms to company standards and that it is understandable, consistent, and complete
+
+Questions
+* Who is involved? (User profiles, Stakeholders, Responsibilities, Organization)
+* What is the current state? (Business processes, problems, weaknesses, opportunities)
+* When must the system be operational? (Timeline, milestones)
+* Where will the system be installed? (Hardware and Software environment)
+* Why is it necessary to develop a new system? (goals, benefits, risks)
+* What functions and performance should the system provide? (use cases, user stories, data size, concurrent access)
+* Which restrictions have to be considered? (programming languages, availability, response time, storage etc.)
+
+## Functional requirements
+Functional requirements describe the functions that the software is to execute.
+* Inputs (Events, Triggers)
+* Outputs (responses, results)
+* Preconditions (additional information needed)
+* Actions
+* Postconditions
+* Side effects
+
+## Non Functional Requirements
+Nonfunctional requirements (NFR) describe restrictions and limitations that need to be considered for the system development:
+* usability, error handling
+* documentation (installing, maintaining, using)
+* portability, compatibility (hardware, operating systems, software interfaces)
+* performance, scalability (response times, concurrent users, workload)
+* safety, security (access permissions, protection against damage, attacks)
+* reliability, availability, maintainability
+
+## SRS software requirement specification
+
+![image](https://user-images.githubusercontent.com/92038788/176676864-649ff170-6d98-457f-a5fa-7e7e437a969a.png)
+
+# Software Version Control
+Version control (also known as revision control, source control, or source code management) is a class of systems responsible for managing changes to computer programs, documents, web sites, or other collections of information. Version control is a component of software configuration management.
+
+A version control system serves the following purposes, among others:
+1. Version control gives access to historical versions of your project.
+2. You can reproduce and understand a bug report on a past version of your software.
+3. Version control enables multiple people to simultaneously work on a single project. Each person edits his or her own copy of the files and chooses when to share those changes with the rest of the team.
+
+## Centralized
+![image](https://user-images.githubusercontent.com/92038788/176677041-de8a0a85-b36e-4b21-8589-1f5f566721cc.png)
+
+## Distributed
+In distributed version control, each user gets his or her own repository and working copy. After you commit, others have no access to your changes until you push your changes to the central repository. A pull needs to be executed to get new data into your local repository.
+
+![image](https://user-images.githubusercontent.com/92038788/176677305-f51b70fa-5f61-4309-bc19-81ac190eaffb.png)
+
+For others to see your changes, 3 things must happen: You commit, You push, They pull (fetch)
+Typical systems are: GNU Arch, Bazaar-NG, BitKeeper, Git, Monotone, Mercurial
+
+# Software Build process (scrtipt)
+
