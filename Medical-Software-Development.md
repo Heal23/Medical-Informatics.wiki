@@ -517,3 +517,74 @@ Typical categories are:
 * Performance issues
 * Unused local variables, methods, parameters
 * Duplicated code
+
+## HTML Unit
+HtmlUnit is a UI-Less browser for Java programs. It models HTML documents and provides an API that allows you to invoke pages, fill out forms, click links, etc... just like you do in your normal browser. It is typically used for testing purposes or to retrieve information from web sites.
+
+## Selenium
+Selenium is a free (open-source) automated testing framework used to validate web applications across different browsers and platforms. Selenium could be used with multiple programming languages like Java, C#, Python etc to create Selenium Test Scripts. Testing done using the Selenium testing tool is usually referred to as Selenium Testing. Selenium Software is not just a single tool but a suite of software, each piece catering to different Selenium QA testing needs of an organization. Here is the list of tools
+* Selenium Integrated Development Environment (IDE)
+* Selenium Remote Control (RC)
+* WebDriver
+* Selenium Grid
+
+![image](https://user-images.githubusercontent.com/92038788/176753976-7867f1a8-045c-44a8-8855-ef309fb926cb.png)
+
+Here are the basic steps which needs to be performed when writing a Selenium test script:
+1. Create a WebDriver instance.
+2. Navigate to a webpage.
+3. Locate a web element on the webpage via locators in selenium.
+4. Perform one or more user actions on the element.
+5. Preload the expected output/browser response to the action.
+6. Run test.
+7. Record results and compare results from them to the expected output.
+
+## Documentation
+A software project could contain several ways of documentation:
+* Requirements (e.g. user stories, use cases)
+* System architecture, design document
+* Code documentation
+* Operation guidelines
+* User guide
+* API description
+
+The first contact to a software project is in many cases the source repository. Each repository should contain a README file which contains the. most important information about the project.
+* General project information
+* Interaction with other systems?
+* Which credentials are used?
+* How to build?
+* How to execute the tests?
+
+Javadoc is a documentation generator for the Java language for generating API documentation in HTML format from Java source code. The HTML format is used for adding the convenience of being able to hyperlink related documents together.
+
+## Security
+There are the following type of threats:
+* Confidentiality
+Protect data from un-authorized access
+* Integrity
+Protect data from being deleted or modified
+* Availability
+Keep the system (and available data) up and running
+
+![image](https://user-images.githubusercontent.com/92038788/176754842-31eee285-be52-4128-868b-b8c6d5f33592.png)
+
+Depending on the software system and the underlying infrastructure the following topics needs to be considered:
+* Authentication/Authorization
+* Backup
+* Attack monitoring
+* System infrastructure management
+* Data encryption
+
+Many types may affect a software system. they depend on a lot of different factor
+* Injection attacks
+* Cross site scripting attacks
+* Session hijacking attack
+* DoS attacks
+* Bruteforce attacks
+
+Encryption:
+* Symmetric encryption
+* Asymmetric Encryption
+
+Web Application
+Apache Tomcat is one of the most popular web servers in the Java community. It ships as a servlet container capable of serving Web Archives with the WAR extension.
