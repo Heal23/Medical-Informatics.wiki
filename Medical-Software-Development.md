@@ -244,5 +244,81 @@ XP Disadvantages
 
 # SCRUM
 
+![image](https://user-images.githubusercontent.com/92038788/176489970-70231d9f-d96d-4bb5-96e3-2e8e79cf86bb.png)
 
+Scrum - Advantages
+* Scrum can help teams complete project deliverables quickly and efficiently
+* Scrum ensures effective use of time and money
+* Large projects are divided into easily manageable sprints
+* Developments are coded and tested during the sprint review
+* Works well for fast-moving development projects
+* The team gets clear visibility through scrum meetings
+* Scrum, being agile, adopts feedback from customers and stakeholders
+* Short sprints enable changes based on feedback a lot more easily
+* The individual effort of each team member is visible during daily scrum meetings
+
+Scrum - Disadvantages
+
+Nothing is perfect, and the Scrum methodology is no exception. In some cases, Scrum is combined with other project management techniques that can help resolve some of these drawbacks:
+* Scrum often leads to scope creep, due to the lack of a definite end-date
+* The chances of project failure are high if individuals aren't very committed or cooperative
+* Adopting the Scrum framework in large teams is challenging
+* The framework can be successful only with experienced team members
+* Daily meetings sometimes frustrate team members
+* If any team member leaves in the middle of a project, it can have a huge negative impact on the project
+* Quality is hard to implement until the team goes through an aggressive testing process
+
+Traditional vs AGILE Software Development Method:
+
+* The agile software development method uses an iterative and team-based approach
+* The agile method requires more customer involvement
+* The traditional method has a more formal documentation and review process
+
+Criteria:
+• the speed of completion
+• the size of the system
+• the level of collaboration and interaction that is possible among the software development team members.
+
+# Selecting Appropriate Models
+
+![image](https://user-images.githubusercontent.com/92038788/176619765-18773458-5e65-405e-99c9-bffe4322a818.png)
+
+# Software Testing
+Software testing is defined as an activity to check whether the actual results match the expected results and to ensure that the software system is defect free. Software testing also helps to identify errors, gaps or missing requirements in contrary to the actual requirements. It can be either done manually or using automated tools. 
+
+### Software testing principles
+* Do not perform tests solely by yourself on the software you have developed yourself
+* Define test results in advance
+* Tests are required during each and every development phase
+* Check results seriously
+* Prepare test data even for invalid or unexpected input
+* Avoid random data testing
+* Do not setup disposable tests
+
+### Software Testing 
+* Failure (exception, crash, impact)
+  * The inability of a system or component to perform its required functions within specified performance requirements 
+* Fault (bug, defect, failure state)
+  * The cause of a failure
+* Error (deviation)
+  * Amount by which the result is incorrect
+* Mistake (Wrong action)
+  * A human action that produces an incorrect result
+ 
+### Types of Software testing and Software testing life cycle
+
+![image](https://user-images.githubusercontent.com/92038788/176624870-c6f996e5-1cf5-4819-aa55-df347c082640.png)
+
+![image](https://user-images.githubusercontent.com/92038788/176625302-0dbf8919-c6aa-40e7-ab35-61ad8524d531.png)
+
+### Software Test Methods
+* Black-Box test           Data-driven I/O testing the functionality according to specification
+* White-Box test           Logical test; all program paths have to be walked through at least once
+* Code Inspection          Joint defect analysis according to formal criteria
+* Walkthrough              (Pier)-Review of documents and code
+* Pier rating              Joint review of code
+* Unit test                Test of single/isolated functions oder code modules/units (classes)
+* Integration test         (Incremental) test of merged parts of an application
+* Function test            Testing functional requirements
+* System test              Test of entire system under realistic conditions
 
