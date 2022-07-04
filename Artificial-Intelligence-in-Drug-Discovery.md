@@ -123,5 +123,67 @@ The adaptive immune system is a flash drive that records all past and current im
 
 ## Generalization of pattern search across sets of sequences
 
+# Large Molecule Biotherapeutic Discovery
+
+## Brief introduction to structure based engineering and concepts of affinity, stability, selectivity and therapeutic window.
+
+Protein Engineering is the design of proteins with desired function by the substitution, addition and or deletion of amino acids.
+
+There are two general strategies for proteins engineering (can work in combination)
+* Rational Design
+  * Computational analysis of antibodies
+  * Empirical engineering of non antibody proteins
+* Direct Evolution
+  * Phage and yeast display
+
+![image](https://user-images.githubusercontent.com/92038788/177170756-a5d7c86f-d2a4-453a-9d7b-13486dc3fde3.png)
+
+### Developing clearly defined design goals
+
+![image](https://user-images.githubusercontent.com/92038788/177170940-7979aba1-e960-440c-b6ea-2fb812bf9b49.png)
+
+![image](https://user-images.githubusercontent.com/92038788/177171623-fb991706-f1b8-4313-8342-e6f0c69454c1.png)
+
+### Absolute vs relative affinities
+Prediction of absolute affinity (DG) for protein: protein interactions is difficult
+* 9 scoring functions applied on more than protein: protein complexes
+* Predict affinity of complex
+* Many scoring functions performed poorly
+
+Ranking of relative affinities (DDG) is easier
+
+DDG Affinity = DG Mutant Affinity – DG WT Affinity
+
+* More than 200 single point mutations for 7 antibody: antigen complexes
+* Cancellation of errors (experimental and computational)
+
+### Basic interaction types
+Direct interaction
+* Non-polar forces: VdW (Packing, dispersion/repulsion)
+* Polar forces: electrostatics (columombic), hydrogen bonds
+* Other (charge transfers, metal ions
+
+Desolvation
+* Non-polar groups (hydrophobic effect)
+* Polar groups (reduction of polar interaction strength)
+* Partial desolvation
+* Bridging waters
+
+
+### Polar interactions: 
+* electrostatics
+Coulomb's law: unlike charges attract, like charges repel
+
+* Hydrogen bonds
+Electrostatic in nature
+  * 10x stronger than van der waals
+  * Directional and orientational
+  * Additive pairwise potential
+ 
+Can take one of many forms
+  * Explicitly using Lennard-Jones like
+    potentials (12-10, 8-6)
+  * Could be based on deviation from
+    ideal H-bond geometry
 
 
